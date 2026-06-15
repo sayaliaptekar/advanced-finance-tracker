@@ -1,0 +1,191 @@
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#eef2ff,#f8fafc);
+}
+
+/* ---------- Sidebar ---------- */
+
+.wrapper{
+    display:flex;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    padding:30px;
+    background: linear-gradient(180deg,#0f172a,#1e293b);
+    box-shadow: 4px 0 20px rgba(0,0,0,0.08);
+}
+
+.sidebar h3{
+    color:white;
+    margin-bottom:45px;
+    font-weight:700;
+}
+
+.sidebar a{
+    display:block;
+    color:#e2e8f0;
+    text-decoration:none;
+    margin-bottom:18px;
+    padding:12px 14px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#334155;
+    transform:translateX(4px);
+}
+
+/* ---------- Main ---------- */
+
+.main-content{
+    margin-left:280px;
+    width:100%;
+    padding:40px;
+}
+
+/* ---------- Cards ---------- */
+
+.card{
+    border:none !important;
+    border-radius:22px !important;
+    box-shadow:0 8px 30px rgba(0,0,0,0.06);
+    background:white;
+}
+
+.dashboard-card{
+    padding:28px;
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-3px);
+}
+
+.chart-box{
+    min-height:330px;
+}
+
+/* ---------- Forms ---------- */
+
+.auth-card{
+    margin-top:90px;
+    border:none;
+    border-radius:24px;
+    padding:35px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.08);
+    background:white;
+}
+
+.form-control{
+    border-radius:14px !important;
+    padding:12px !important;
+    border:1px solid #dbeafe !important;
+}
+
+.form-control:focus{
+    box-shadow:none !important;
+    border:1px solid #3b82f6 !important;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-primary{
+    background:#2563eb !important;
+    border:none !important;
+    border-radius:12px !important;
+    padding:11px !important;
+}
+
+.btn-success{
+    border-radius:12px !important;
+    padding:11px !important;
+}
+
+.btn-danger{
+    border-radius:10px !important;
+}
+
+/* ---------- Table ---------- */
+
+table{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.progress{
+    height:24px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    font-weight:600;
+}
+/* DARK MODE */
+
+.dark-theme{
+    background:#0f172a !important;
+    color:white !important;
+}
+
+.dark-theme .card{
+    background:#1e293b !important;
+    color:white !important;
+}
+
+.dark-theme table{
+    background:#1e293b !important;
+    color:white !important;
+}
+
+.dark-theme .main-content{
+    background:#0f172a !important;
+}
+
+.sidebar i{
+    margin-right:8px;
+}
+body{
+    background:#f4f7fc;
+}
+
+/* cards glow */
+.dashboard-card{
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+/* table styling */
+table{
+    border-radius:10px;
+    overflow:hidden;
+}
+
+/* buttons */
+.btn{
+    border-radius:10px;
+}
+/* ---------- Charts ---------- */
+
+.chart-box{
+    height:350px;
+    position:relative;
+    padding:15px;
+}
+
+.chart-box canvas{
+    max-width:100% !important;
+    max-height:280px !important;
+    margin:auto;
+}

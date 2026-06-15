@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card p-4">
+
+        <h2>Set Monthly Budget 💸</h2>
+
+        <form method="POST">
+
+            <input
+                name="amount"
+                class="form-control mb-3"
+                placeholder="Enter Budget">
+
+            <button class="btn btn-primary w-100">
+                Save Budget
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

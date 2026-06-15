@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card dashboard-card p-5">
+
+                <h2 class="mb-4 fw-bold">
+                    Add New Transaction 💸
+                </h2>
+
+                <form method="POST">
+
+                    <!-- Transaction Type -->
+
+                    <label class="mb-2 fw-bold">
+                        Transaction Type
+                    </label>
+
+                    <select
+                        name="type"
+                        class="form-control mb-4"
+                        required>
+
+                        <option value="">
+                            Select Type
+                        </option>
+
+                        <option>
+                            Income
+                        </option>
+
+                        <option>
+                            Expense
+                        </option>
+
+                    </select>
+
+
+                    <!-- Category -->
+
+                    <label class="mb-2 fw-bold">
+                        Category
+                    </label>
+
+                    <input
+                        name="category"
+                        class="form-control mb-4"
+                        placeholder="Food / Salary / Travel..."
+                        required>
+
+
+                    <!-- Amount -->
+
+                    <label class="mb-2 fw-bold">
+                        Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        name="amount"
+                        class="form-control mb-4"
+                        placeholder="Enter Amount"
+                        required>
+
+
+                    <!-- Date -->
+
+                    <label class="mb-2 fw-bold">
+                        Date
+                    </label>
+
+                    <input
+                        type="date"
+                        name="date"
+                        class="form-control mb-4"
+                        required>
+
+
+                    <button
+                        class="btn btn-success w-100">
+
+                        Save Transaction
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

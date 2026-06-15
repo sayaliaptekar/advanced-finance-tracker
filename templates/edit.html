@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card dashboard-card p-5">
+
+                <h2 class="mb-4 fw-bold">
+                    Edit Transaction ✏️
+                </h2>
+
+                <form method="POST">
+
+                    <!-- Type -->
+
+                    <label class="mb-2 fw-bold">
+                        Transaction Type
+                    </label>
+
+                    <select
+                        name="type"
+                        class="form-control mb-4">
+
+                        <option
+                            {% if t.type=="Income" %}
+                            selected
+                            {% endif %}>
+                            Income
+                        </option>
+
+                        <option
+                            {% if t.type=="Expense" %}
+                            selected
+                            {% endif %}>
+                            Expense
+                        </option>
+
+                    </select>
+
+
+                    <!-- Category -->
+
+                    <label class="mb-2 fw-bold">
+                        Category
+                    </label>
+
+                    <input
+                        name="category"
+                        value="{{ t.category }}"
+                        class="form-control mb-4">
+
+
+                    <!-- Amount -->
+
+                    <label class="mb-2 fw-bold">
+                        Amount
+                    </label>
+
+                    <input
+                        name="amount"
+                        value="{{ t.amount }}"
+                        class="form-control mb-4">
+
+
+                    <!-- Date -->
+
+                    <label class="mb-2 fw-bold">
+                        Date
+                    </label>
+
+                    <input
+                        type="date"
+                        name="date"
+                        value="{{ t.date }}"
+                        class="form-control mb-4">
+
+
+                    <button
+                        class="btn btn-warning w-100">
+
+                        Update Transaction
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

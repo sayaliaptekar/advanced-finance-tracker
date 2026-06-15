@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <!-- PROFILE CARD -->
+
+            <div class="card dashboard-card p-5">
+
+                <div class="text-center mb-4">
+
+                    <h1>👤</h1>
+
+                    <h2 class="fw-bold">
+
+                        {{ current_user.username }}
+
+                    </h2>
+
+                    <p class="text-muted">
+
+                        Personal Finance Profile
+
+                    </p>
+
+                </div>
+
+
+                <!-- STATS -->
+
+                <div class="row text-center">
+
+
+                    <div class="col-md-6 mb-4">
+
+                        <div class="card p-4">
+
+                            <h6>Total Transactions</h6>
+
+                            <h3 class="fw-bold text-primary">
+
+                                {{ total_transactions }}
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-4">
+
+                        <div class="card p-4">
+
+                            <h6>Total Income</h6>
+
+                            <h3 class="fw-bold text-success">
+
+                                ₹ {{ income }}
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-4">
+
+                        <div class="card p-4">
+
+                            <h6>Total Expense</h6>
+
+                            <h3 class="fw-bold text-danger">
+
+                                ₹ {{ expense }}
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-4">
+
+                        <div class="card p-4">
+
+                            <h6>Current Balance</h6>
+
+                            <h3 class="fw-bold text-warning">
+
+                                ₹ {{ balance }}
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <div class="text-center mt-3">
+
+                    <a href="/dashboard"
+                       class="btn btn-primary">
+
+                        Back To Dashboard
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
